@@ -9,10 +9,10 @@ At Home Pros Roofing and Contracting, we understand that your roof is more than 
 ✅ Financing Available – Flexible options to fit your budget.
 
 Our Roofing Services
-🏠 Residential Roofing – New installations, replacements, and repairs to keep your home safe and secure.
-🏢 Commercial Roofing – Expert solutions for businesses, ensuring long-lasting protection.
-⚡ Emergency Roof Repairs – Quick response to storm damage and leaks.
-🔍 Roof Inspections & Maintenance – Prevent costly repairs with regular check-ups.
+🏠 [Residential Roofing](https://homeprosroofingfl.com/residential-roofing/) – New installations, replacements, and repairs to keep your home safe and secure.
+🏢 [Commercial Roofing](https://homeprosroofingfl.com/commercial-roofing/) – Expert solutions for businesses, ensuring long-lasting protection.
+⚡ [Emergency Roof Repairs](https://homeprosroofingfl.com/storm-damage-roof-repair/) – Quick response to storm damage and leaks.
+🔍 [Roof Inspections & Maintenance](https://homeprosroofingfl.com/home-remodeling/) – Prevent costly repairs with regular check-ups.
 
 No matter the size of your roofing project, we’ve got you covered!
 
@@ -20,7 +20,7 @@ Why Choose Home Pros?
 💯 Customer Satisfaction First – We treat every home like our own.
 🔨 Experienced Roofing Professionals – Years of hands-on expertise.
 ⏳ Timely & Reliable Service – On-time project completion.
-📞 Free Roof Inspections & Estimates – Honest assessments with no pressure.
+📞 [Free Roof Inspections & Estimates](https://app.roofr.com/instant-estimator/d75fae97-7d75-4561-bdf1-0b88992c4647/HomeProsroofing/address) – Honest assessments with no pressure.
 
 We believe in building trust, one roof at a time. Whether you need a roof repair, replacement, or new installation, we are here to help!
 
@@ -29,6 +29,6 @@ Don't wait for leaks to become bigger problems! Contact Home Pros Roofing and Co
 
 📍 Serving Central Florida
 📞 Call Now: (407) 486-6484
-🌐 Visit Us: https://homeprosroofingfl.com/
+🌐 Visit Us: [www.homeprosroofingfl.com](https://homeprosroofingfl.com/)
 
 ✔️ Quality Roofing. Honest Service. Local Experts. Let’s protect what matters most—your home!
